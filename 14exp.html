@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu - Flexbox</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px;
+background: #fff8f0; }
+h1 { text-align: center; }
+.menu {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+align-items: stretch;
+gap: 20px;
+}
+.item {
+flex: 1 1 220px;
+max-width: 280px;
+background: #fff;
+border: 1px solid #e0cdb8;
+border-radius: 8px;
+padding: 15px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+.item h3 { margin-top: 0; }
+.price { font-weight: bold; color: #b34700; align-self: flex-end; }
+</style>
+</head>
+<body>
+<h1>Campus Cafe Menu</h1>
+<div class="menu">
+<div class="item"><h3>Veg Burger</h3>
+<p>Crispy patty with fresh lettuce and sauce.</p>
+<span class="price">Rs. 80</span></div>
+<div class="item"><h3>Paneer Wrap</h3>
+<p>Grilled paneer and vegetables in a soft wrap.</p>
+<span class="price">Rs. 90</span></div>
+<div class="item"><h3>Masala Dosa</h3>
+<p>South Indian dosa served with chutney and sambar.</p>
+<span class="price">Rs. 70</span></div>
+<div class="item"><h3>Cold Coffee</h3>
+<p>Chilled coffee blended with ice cream.</p>
+<span class="price">Rs. 60</span></div>
+<div class="item"><h3>Chocolate Brownie</h3>
+<p>Warm brownie with chocolate sauce.</p>
+<span class="price">Rs. 75</span></div>
+<div class="item"><h3>Fresh Lime Soda</h3>
+<p>Refreshing sweet or salted lime soda.</p>
+<span class="price">Rs. 40</span></div>
+</div>
+</body>
+</html>

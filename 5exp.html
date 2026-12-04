@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annual Tech Fest 2026 - Chitkara University</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    nav a { margin-right: 15px; }
+    figure { display: inline-block; margin: 10px; text-align: center; }
+    section { margin-bottom: 25px; }
+  </style>
+</head>
+<body>
+  <!-- Header and navigation -->
+  <header>
+    <h1>Annual Tech Fest 2026</h1>
+    <p>Chitkara University, Punjab | 20 November 2026</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#audio">Audio</a>
+    <a href="#video">Video</a>
+  </nav>
+  <hr>
+
+  <main>
+    <!-- Image with alt, width and height attributes -->
+    <section id="about">
+      <h2>About the Event</h2>
+      <p>Join us for a day of coding contests, project exhibitions,
+      workshops and cultural performances.</p>
+      <img src="images/banner.jpg" alt="Tech Fest 2026 banner" width="600" height="250">
+    </section>
+
+    <!-- Images with captions using figure and figcaption -->
+    <section id="gallery">
+      <h2>Photo Gallery</h2>
+      <figure>
+        <img src="images/coding.jpg" alt="Students in the coding contest" width="250" height="170" title="Coding Contest">
+        <figcaption>Coding Contest</figcaption>
+      </figure>
+      <figure>
+        <img src="images/exhibition.jpg" alt="Project exhibition stalls" width="250" height="170" title="Project Exhibition">
+        <figcaption>Project Exhibition</figcaption>
+      </figure>
+      <figure>
+        <img src="images/cultural.jpg" alt="Cultural performance on stage" width="250" height="170" title="Cultural Night">
+        <figcaption>Cultural Night</figcaption>
+      </figure>
+    </section>
+
+    <!-- Audio with controls and multiple sources -->
+    <section id="audio">
+      <h2>Event Theme Song</h2>
+      <audio controls preload="metadata">
+        <source src="media/theme.mp3" type="audio/mpeg">
+        <source src="media/theme.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- Video with controls, poster and multiple sources -->
+    <section id="video">
+      <h2>Event Highlights</h2>
+      <video width="560" height="315" controls poster="images/poster.jpg" preload="metadata">
+        <source src="media/highlights.mp4" type="video/mp4">
+        <source src="media/highlights.webm" type="video/webm">
+        Your browser does not support the video element.
+      </video>
+      <h3>Looping Preview (muted)</h3>
+      <video width="320" height="180" autoplay muted loop>
+        <source src="media/preview.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 Divjot Kaur, Chitkara University</p>
+  </footer>
+</body>
+</html>
