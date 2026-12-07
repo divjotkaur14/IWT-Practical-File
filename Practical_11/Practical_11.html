@@ -1,0 +1,36 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<title>Inline, Internal and External CSS</title> 
+ 
+<!-- External CSS --> 
+<link rel="stylesheet" href="style.css"> 
+ 
+<!-- Internal CSS --> 
+<style> 
+h2 { color: #1f3a5f; font-size: 1.6em; text-transform: uppercase; } 
+p  { font-size: 16px; line-height: 1.6; } 
+.note { background-color: rgb(255, 243, 205); padding: 10px; } 
+#info { color: #006400; font-style: italic; } 
+</style> 
+</head> 
+<body> 
+<h1 style="color: crimson; text-align: center;">CSS Demonstration</h1> 
+ 
+<h2>Internal CSS</h2> 
+<p class="note">This paragraph is styled by an internal style sheet.</p> 
+ 
+<h2>External CSS</h2> 
+<p id="info">This paragraph is styled using the ID selector.</p> 
+<p class="big">Font size here is set in em and px units.</p> 
+ 
+<h2>Typography</h2> 
+<p style="font-family: Georgia, serif; letter-spacing: 2px; 
+text-decoration: underline;"> 
+Inline style: font family, letter spacing and underline.</p> 
+<p style="width: 50%; text-align: justify;"> 
+Width in percentage and justified text. Lorem ipsum dolor sit amet, 
+consectetur adipiscing elit, sed do eiusmod tempor.</p> 
+</body> 
+</html>
