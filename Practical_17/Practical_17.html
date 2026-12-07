@@ -1,0 +1,61 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<title>CSS Transforms, Transitions and Animations</title> 
+<style> 
+body { font-family: Arial, sans-serif; text-align: center; 
+background: #f0f4f8; } 
+ 
+/* Transition + transform on image */ 
+.pic { width: 200px; border-radius: 8px; 
+transition: transform 0.5s ease, box-shadow 0.5s; } 
+.pic:hover { transform: scale(1.15) rotate(4deg); 
+box-shadow: 0 8px 20px rgba(0,0,0,0.4); } 
+ 
+/* Button transition */ 
+.btn { padding: 10px 24px; border: none; background: #1f3a5f; 
+color: #fff; font-size: 16px; cursor: pointer; 
+transition: background 0.3s, transform 0.3s; } 
+.btn:hover { background: #d84315; transform: translateY(-4px); } 
+ 
+/* Card flip-up effect */ 
+.card { display: inline-block; width: 220px; padding: 20px; 
+background: #fff; margin: 20px; 
+transition: transform 0.4s; } 
+.card:hover { transform: translateY(-10px) skewX(-3deg); } 
+ 
+/* Keyframe animations */ 
+@keyframes bounce { 
+0%, 100% { transform: translateY(0); } 
+50%      { transform: translateY(-40px); } 
+} 
+@keyframes spin { 
+from { transform: rotate(0deg); } 
+to   { transform: rotate(360deg); } 
+} 
+@keyframes fade { 
+0%   { opacity: 0; } 
+100% { opacity: 1; } 
+} 
+.ball { width: 50px; height: 50px; background: #e53935; 
+border-radius: 50%; margin: 40px auto; 
+animation: bounce 1.2s ease-in-out infinite; } 
+.loader { width: 50px; height: 50px; margin: 20px auto; 
+border: 6px solid #ccc; border-top-color: #1f3a5f; 
+border-radius: 50%; animation: spin 1s linear infinite; } 
+h1 { animation: fade 2s ease-in; } 
+</style> 
+</head> 
+<body> 
+<h1>Transforms and Animations</h1> 
+<img class="pic" src="images/campus.jpg" alt="Campus"> 
+<br><br> 
+<button class="btn">Hover Me</button> 
+<br> 
+<div class="card">Card 1</div> 
+<div class="card">Card 2</div> 
+<div class="ball"></div> 
+<div class="loader"></div> 
+</body> 
+</html>
