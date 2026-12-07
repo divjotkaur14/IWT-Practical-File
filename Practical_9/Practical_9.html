@@ -1,0 +1,63 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Student Portal - Chitkara University</title> 
+<style> 
+* { box-sizing: border-box; } 
+body { margin: 0; font-family: Arial, sans-serif; color: #222; } 
+nav { background: #1f3a5f; padding: 12px 20px; } 
+nav a { color: #fff; text-decoration: none; margin-right: 20px; } 
+nav a:hover { text-decoration: underline; } 
+section { max-width: 800px; margin: 20px auto; padding: 0 15px; } 
+.btn { background: #1f3a5f; color: #fff; border: none; 
+padding: 9px 18px; border-radius: 4px; cursor: pointer; } 
+.btn:hover { background: #2f5a94; } 
+input, textarea { width: 100%; padding: 8px; margin: 5px 0 12px; 
+border: 1px solid #999; border-radius: 4px; } 
+#msg { display: none; padding: 10px; background: #e3f4e3; 
+border: 1px solid #5a9a5a; margin-top: 12px; } 
+</style> 
+</head> 
+<body> 
+<nav> 
+<a href="#home">Home</a> 
+<a href="#courses">Courses</a> 
+<a href="#notices">Notices</a> 
+<a href="#feedback">Feedback</a> 
+</nav> 
+ 
+<section id="home"> 
+<h1>Welcome to the Student Portal</h1> 
+<p>View your courses, read notices and send feedback.</p> 
+<a class="btn" href="#courses">View Courses</a> 
+</section> 
+ 
+<section id="courses"> 
+<h2>My Courses</h2> 
+<ul> 
+<li>Introduction to Web Technologies (26CSE0106)</li> 
+<li>Programming in C</li> 
+<li>Engineering Mathematics</li> 
+</ul> 
+</section> 
+ 
+<section id="notices"> 
+<h2>Notices</h2> 
+<p>Practical file submission: 5 December 2026.</p> 
+</section> 
+ 
+<section id="feedback"> 
+<h2>Feedback Form</h2> 
+<form id="fb"> 
+<label for="n">Name</label> 
+<input type="text" id="n" required> 
+<label for="c">Comments</label> 
+<textarea id="c" rows="4" required></textarea> 
+<button type="submit" class="btn">Submit Feedback</button> 
+</form> 
+<p id="msg">Thank you! Your feedback has been submitted.</p> 
+</section> 
+</body> 
+</html>
