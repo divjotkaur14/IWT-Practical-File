@@ -1,0 +1,3 @@
+Practical 16
+
+Aim: To develop a webpage with pseudo -classes and pseudo -elements, using ::before and ::after to insert decorative or functional content without modifying the HTML.

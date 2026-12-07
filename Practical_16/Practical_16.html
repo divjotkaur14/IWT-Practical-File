@@ -1,0 +1,48 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<title>Pseudo-classes and Pseudo-elements</title> 
+<style> 
+body { font-family: Arial, sans-serif; margin: 30px; } 
+ 
+/* Pseudo-classes */ 
+a:link    { color: #1f3a5f; } 
+a:visited { color: purple; } 
+a:hover   { color: #d84315; text-decoration: none; } 
+a:active  { color: red; } 
+input:focus { background: #fffde7; outline: 2px solid #1f3a5f; } 
+li:nth-child(odd)  { background: #e8eef7; } 
+li:nth-child(even) { background: #f9fbe7; } 
+li:first-child { font-weight: bold; } 
+li:last-child  { border-bottom: 2px solid #1f3a5f; } 
+button:hover:not(:disabled) { background: #1f3a5f; color: #fff; } 
+ 
+/* Pseudo-elements */ 
+h1::before { content: "\2605 "; color: gold; } 
+h1::after  { content: " \2605"; color: gold; } 
+p::first-line   { font-weight: bold; } 
+p::first-letter { font-size: 2em; color: #b71c1c; } 
+.required::after { content: " *"; color: red; } 
+a[href^="http"]::after { content: " \2197"; font-size: 0.8em; } 
+::selection { background: #ffeb3b; color: #000; } 
+</style> 
+</head> 
+<body> 
+<h1>Pseudo Demo</h1> 
+<p>Pseudo-elements insert content using CSS only. The first line and 
+the first letter of this paragraph are styled separately.</p> 
+ 
+<ul> 
+<li>Item one</li><li>Item two</li><li>Item three</li> 
+<li>Item four</li> 
+</ul> 
+ 
+<p><a href="https://www.chitkara.edu.in">Chitkara University</a></p> 
+ 
+<label class="required">Name</label> 
+<input type="text" placeholder="Click to focus"> 
+<button>Hover me</button> 
+<button disabled>Disabled</button> 
+</body> 
+</html>
