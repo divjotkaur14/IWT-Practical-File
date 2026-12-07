@@ -1,0 +1,43 @@
+Practical 1
+
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Theory:
+1. Client–Server Architecture 
+Client–server architecture is a model in which work is divided between two roles: a client that 
+requests a service and a server that provides it. The two communicate over a network using a 
+fixed protocol, which on the web is HTTP (or HTTPS). 
+• Client: The requester. Here it is the web browser (Chrome, Edge, Firefox), which sends 
+requests and displays the results. 
+• Server: A program on a remote machine that listens for requests, processes them and 
+returns responses such as HTML, CSS, JavaScript, images or JSON. 
+• Network: The Internet or a LAN that carries the messages, using HTTP/HTTPS over 
+TCP/IP. 
+Working of a page load 
+1. The user types a URL, e.g. https://www.chitkara.edu.in. 
+2. The browser resolves the domain name to an IP address using DNS. 
+3. The browser opens a TCP connection to the server (plus a TLS handshake for HTTPS). 
+4. The browser sends an HTTP request. 
+5. The server processes the request (it may run application code or query a database). 
+6. The server sends back an HTTP response containing a status code, headers and a body. 
+7. The browser renders the HTML and makes further requests for CSS, JavaScript and 
+images. 
+Key properties: one server can serve many clients at the same time, communication follows 
+the request–response pattern, and HTTP is stateless, i.e. every request is independent (cookies 
+and sessions are used to add state). 
+2. Structure of HTTP Messages 
+• HTTP Request: request line (method, path, version, e.g. GET /index.html HTTP/1.1), 
+headers (Host, User-Agent, Accept, Cookie) and an optional body (for POST/PUT). 
+• HTTP Response: status line (version and status code, e.g. HTTP/1.1 200 OK), headers 
+(Content-Type, Content -Length, Server, Set -Cookie, Cache -Control) and the body 
+(HTML, JSON, image, etc.). 
+• Common methods: GET (fetch data), POST (submit data), PUT (update data), DELETE 
+(remove data). 
+HTTP status code classes 
+Range Meaning Examples 
+1xx Informational 101 Switching Protocols 
+2xx Success 200 OK, 201 Created 
+3xx Redirection 301 Moved Permanently, 304 Not Modified 
+Range Meaning Examples 
+4xx Client error 400 Bad Request, 404 Not Found 
+5xx Server error 500 Internal Server Error
