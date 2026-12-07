@@ -1,0 +1,3 @@
+Practical 6
+
+Aim: To create an HTML5 form for an online student registration portal using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.
