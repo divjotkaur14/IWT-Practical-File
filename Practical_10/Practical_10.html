@@ -1,0 +1,77 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Accessible Student Portal</title> 
+<style> 
+body { font-family: Arial, sans-serif; font-size: 18px; 
+line-height: 1.5; color: #111; margin: 0; } 
+.skip { position: absolute; left: -999px; } 
+.skip:focus { left: 10px; top: 10px; background: #ff0; 
+padding: 6px; } 
+header, main, footer { padding: 15px 25px; } 
+header { background: #1f3a5f; color: #fff; } 
+nav a { color: #fff; margin-right: 18px; } 
+a:focus, button:focus, input:focus, select:focus { 
+outline: 3px solid #ff9800; outline-offset: 2px; } 
+label { display: block; margin-top: 12px; font-weight: bold; } 
+input, select { padding: 6px; font-size: 16px; width: 280px; } 
+button { margin-top: 15px; padding: 8px 18px; font-size: 16px; } 
+</style> 
+</head> 
+<body> 
+<a class="skip" href="#content">Skip to main content</a> 
+ 
+<header> 
+<h1>Student Portal</h1> 
+<nav aria-label="Main navigation"> 
+<a href="#content">Home</a> 
+<a href="#gallery">Campus</a> 
+<a href="#contact">Contact Form</a> 
+</nav> 
+</header> 
+ 
+<main id="content"> 
+<section id="gallery" aria-labelledby="g-head"> 
+<h2 id="g-head">Our Campus</h2> 
+<figure> 
+<img src="images/campus.jpg" width="400" height="250" 
+alt="Main academic block of Chitkara University 
+surrounded by green lawns"> 
+<figcaption>The main academic block</figcaption> 
+</figure> 
+</section> 
+ 
+<section id="contact" aria-labelledby="c-head"> 
+<h2 id="c-head">Contact Form</h2> 
+<form action="#" method="post"> 
+<fieldset> 
+<legend>Your details</legend> 
+<label for="nm">Full name</label> 
+<input type="text" id="nm" name="nm" required 
+aria-required="true" autocomplete="name"> 
+ 
+<label for="em">Email address</label> 
+<input type="email" id="em" name="em" required 
+aria-describedby="em-help" autocomplete="email"> 
+<small id="em-help">We will never share your email.</small> 
+ 
+<label for="tp">Topic</label> 
+<select id="tp" name="tp"> 
+<option>Admissions</option> 
+<option>Examinations</option> 
+<option>Hostel</option> 
+</select> 
+</fieldset> 
+<button type="submit">Send Message</button> 
+</form> 
+<p role="status" aria-live="polite" id="status"></p> 
+</section> 
+</main> 
+ 
+<footer> 
+<p><small>&copy; 2026 Chitkara University</small></p> 
+</footer> 
+</body> 
+</html>
