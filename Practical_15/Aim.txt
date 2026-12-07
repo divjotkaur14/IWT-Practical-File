@@ -1,0 +1,3 @@
+Practical 15
+
+Aim: To create a responsive news webpage that works across mobile phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
