@@ -1,0 +1,3 @@
+Practical 20
+
+Aim: To identify and correct incorrectly aligned elements, non-working links and HTML/CSS errors in a college website using Browser Developer Tools, and to validate the corrected HTML and CSS code.
