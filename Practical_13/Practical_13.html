@@ -1,0 +1,49 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<title>Service Cards - Box Model</title> 
+<style> 
+* { box-sizing: border-box; } 
+body { font-family: Arial, sans-serif; background: #eef2f7; 
+margin: 0; padding: 30px; } 
+.card { 
+width: 280px; 
+height: 260px; 
+margin: 15px; 
+padding: 20px; 
+border: 2px solid #1f3a5f; 
+border-radius: 8px; 
+background-color: #ffffff; 
+display: inline-block; 
+vertical-align: top; 
+} 
+.card h3 { margin: 0 0 10px; color: #1f3a5f; } 
+.card p  { margin: 0 0 15px; font-size: 14px; } 
+.price { font-size: 22px; font-weight: bold; color: #2e7d32; } 
+.card a { display: inline-block; padding: 8px 16px; 
+background: #1f3a5f; color: #fff; text-decoration: none; } 
+.content-box { box-sizing: content-box; background: #ffe0b2; } 
+</style> 
+</head> 
+<body> 
+<div class="card"> 
+<h3>Web Design</h3> 
+<p>Responsive websites for colleges and small businesses.</p> 
+<p class="price">Rs. 4,999</p> 
+<a href="#">Order Now</a> 
+</div> 
+<div class="card"> 
+<h3>App Development</h3> 
+<p>Android and web applications built to your requirements.</p> 
+<p class="price">Rs. 9,999</p> 
+<a href="#">Order Now</a> 
+</div> 
+<div class="card content-box"> 
+<h3>Content-box Card</h3> 
+<p>Width grows by padding and border because of content-box.</p> 
+<p class="price">Rs. 2,999</p> 
+<a href="#">Order Now</a> 
+</div> 
+</body> 
+</html>
